@@ -54,11 +54,11 @@ Aplicación Android desarrollada con **Jetpack Compose** para practicar la naveg
 
 ## Flujo de navegación
 - **Inicio** → Detalle o Perfil
-- **Detalle** → guarda el perfil y navega a Perfil
-- **Perfil** → Inicio o Detalle para seguir agregando perfiles
+- **Agregar perfil** → guarda el perfil y navega a Perfil
+- **Ver perfil** → Inicio o Detalle para seguir agregando perfiles
 
 ## Qué hace la app ahora
 - En **Inicio** ves un resumen y dos botones interactivos.
-- En **Detalle** eliges una foto, escribes nombre y descripción, validas los campos y guardas el perfil.
-- En **Perfil** ves la lista de perfiles guardados con foto y descripción.
+- En **Agregar perfiles** eliges una foto, escribes nombre y descripción, validas los campos y guardas el perfil.
+- En **Ver perfiles** ves la lista de perfiles guardados con foto y descripción.
 
