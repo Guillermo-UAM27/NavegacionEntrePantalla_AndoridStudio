@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Navegacionentrepantalla</string>
+    <string name="home_title">Pantalla de Inicio</string>
+    <string name="home_description">Esta es la pantalla inicial donde comienza la navegación.</string>
+    <string name="home_profiles_label">Perfiles guardados</string>
+    <string name="home_welcome">Crea, guarda y revisa perfiles con foto y descripción.</string>
+    <string name="detail_title">Pantalla de Detalle</string>
+    <string name="detail_description">Aquí se muestra información adicional del flujo de navegación.</string>
+    <string name="detail_form_title">Registrar nuevo perfil</string>
+    <string name="detail_form_hint">Completa la foto, el nombre y una breve descripción.</string>
+    <string name="detail_select_photo">Seleccionar foto de perfil</string>
+    <string name="detail_photo_preview">Vista previa de la foto seleccionada</string>
+    <string name="detail_name_label">Nombre del perfil</string>
+    <string name="detail_description_label">Descripción del perfil</string>
+    <string name="detail_save_profile">Guardar perfil</string>
+    <string name="detail_clear_form">Limpiar formulario</string>
+    <string name="error_name_required">El nombre es obligatorio.</string>
+    <string name="error_description_required">La descripción es obligatoria.</string>
+    <string name="error_photo_required">Debes seleccionar una foto de perfil.</string>
+    <string name="error_form_incomplete">Completa todos los campos antes de guardar.</string>
+    <string name="profile_title">Pantalla de Perfil</string>
+    <string name="profile_description">Resumen de usuario y regreso al flujo principal.</string>
+    <string name="profile_list_title">Perfiles agregados</string>
+    <string name="profile_empty_title">Aún no hay perfiles guardados</string>
+    <string name="profile_empty_description">Ve a la pantalla de detalle para registrar el primero.</string>
+    <string name="profile_total_format">Total de perfiles: %1$d</string>
+    <string name="search_profile_label">Buscar perfil por nombre</string>
+    <string name="search_no_results">No hay resultados para esa búsqueda.</string>
+    <string name="go_to_detail">Agregar perfil</string>
+    <string name="go_to_profile">Ver perfiles</string>
+    <string name="back_to_home">Volver al Inicio</string>
+    <string name="back_to_detail">Volver al Detalle</string>
+    <string name="add_new_profile">Agregar otro perfil</string>
+    <string name="detail_edit_title">Editar perfil</string>
+    <string name="detail_save_changes">Guardar cambios</string>
+</resources>
